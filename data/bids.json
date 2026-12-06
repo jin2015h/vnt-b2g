@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 11:45",
+  "updatedAt": "2026-12-06 11:01",
   "status": "done",
   "stage": "✅ 완료 — 15건",
   "total": 15,
@@ -145,6 +145,26 @@
       "source": "bizinfo"
     },
     {
+      "id": "BIZ-PBLN_000000000128263",
+      "stage": "지원사업",
+      "title": "[충남] 보령시 2027년 청년어촌정착지원사업 사업대상자 모집 공고",
+      "agency": "",
+      "demandAgency": "",
+      "budget": "미정",
+      "deadline": "2026-12-21",
+      "postDate": "2026-12-01",
+      "contractType": "공모/지원",
+      "category": "기타",
+      "keywords": [],
+      "description": "[충남] 보령시 2027년 청년어촌정착지원사업 사업대상자 모집 공고",
+      "requirements": [],
+      "specUrl": "",
+      "draftUrl": "",
+      "contact": "",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128263",
+      "source": "bizinfo"
+    },
+    {
       "id": "BIZ-PBLN_000000000128262",
       "stage": "지원사업",
       "title": "[전북] 4극3특 과학기술혁신지원사업 오픈이노베이션 랩 시험분석ㆍ인증 지원 참여기업 모집 공고",
@@ -262,26 +282,6 @@
       "draftUrl": "",
       "contact": "",
       "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128266",
-      "source": "bizinfo"
-    },
-    {
-      "id": "BIZ-PBLN_000000000128263",
-      "stage": "지원사업",
-      "title": "[충남] 보령시 2027년 청년어촌정착지원사업 사업대상자 모집 공고",
-      "agency": "",
-      "demandAgency": "",
-      "budget": "미정",
-      "deadline": "2026-12-21",
-      "postDate": "2026-12-01",
-      "contractType": "공모/지원",
-      "category": "기타",
-      "keywords": [],
-      "description": "[충남] 보령시 2027년 청년어촌정착지원사업 사업대상자 모집 공고",
-      "requirements": [],
-      "specUrl": "",
-      "draftUrl": "",
-      "contact": "",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128263",
       "source": "bizinfo"
     },
     {
