@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 11:01",
+  "updatedAt": "2026-12-07 11:13",
   "status": "done",
   "stage": "✅ 완료 — 15건",
   "total": 15,
@@ -45,26 +45,6 @@
       "source": "bizinfo"
     },
     {
-      "id": "BIZ-PBLN_000000000128259",
-      "stage": "지원사업",
-      "title": "2026년 K-뷰티 수출 거점 육성사업 참여기업 추가 모집 공고",
-      "agency": "",
-      "demandAgency": "",
-      "budget": "미정",
-      "deadline": "2026-12-08",
-      "postDate": "2026-12-01",
-      "contractType": "공모/지원",
-      "category": "기타",
-      "keywords": [],
-      "description": "2026년 K-뷰티 수출 거점 육성사업 참여기업 추가 모집 공고",
-      "requirements": [],
-      "specUrl": "",
-      "draftUrl": "",
-      "contact": "",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128259",
-      "source": "bizinfo"
-    },
-    {
       "id": "BIZ-PBLN_000000000128265",
       "stage": "지원사업",
       "title": "2026년 시리즈ㆍ영상 촬영 제작 지원사업 연장 공고",
@@ -82,6 +62,26 @@
       "draftUrl": "",
       "contact": "",
       "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128265",
+      "source": "bizinfo"
+    },
+    {
+      "id": "BIZ-PBLN_000000000128259",
+      "stage": "지원사업",
+      "title": "2026년 K-뷰티 수출 거점 육성사업 참여기업 추가 모집 공고",
+      "agency": "",
+      "demandAgency": "",
+      "budget": "미정",
+      "deadline": "2026-12-08",
+      "postDate": "2026-12-01",
+      "contractType": "공모/지원",
+      "category": "기타",
+      "keywords": [],
+      "description": "2026년 K-뷰티 수출 거점 육성사업 참여기업 추가 모집 공고",
+      "requirements": [],
+      "specUrl": "",
+      "draftUrl": "",
+      "contact": "",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128259",
       "source": "bizinfo"
     },
     {
@@ -205,6 +205,26 @@
       "source": "bizinfo"
     },
     {
+      "id": "BIZ-PBLN_000000000128260",
+      "stage": "지원사업",
+      "title": "[경남] 창녕군 2027년 청년창업농 맞춤형 지원사업 신청 접수 공고",
+      "agency": "",
+      "demandAgency": "",
+      "budget": "미정",
+      "deadline": "2026-12-22",
+      "postDate": "2026-11-27",
+      "contractType": "공모/지원",
+      "category": "기타",
+      "keywords": [],
+      "description": "[경남] 창녕군 2027년 청년창업농 맞춤형 지원사업 신청 접수 공고",
+      "requirements": [],
+      "specUrl": "",
+      "draftUrl": "",
+      "contact": "",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128260",
+      "source": "bizinfo"
+    },
+    {
       "id": "BIZ-PBLN_000000000128272",
       "stage": "지원사업",
       "title": "[전남광주] 광산구 2026년 임차 소상공인 카드수수료 지원사업 공고",
@@ -282,26 +302,6 @@
       "draftUrl": "",
       "contact": "",
       "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128266",
-      "source": "bizinfo"
-    },
-    {
-      "id": "BIZ-PBLN_000000000128260",
-      "stage": "지원사업",
-      "title": "[경남] 창녕군 2027년 청년창업농 맞춤형 지원사업 신청 접수 공고",
-      "agency": "",
-      "demandAgency": "",
-      "budget": "미정",
-      "deadline": "2026-12-22",
-      "postDate": "2026-11-27",
-      "contractType": "공모/지원",
-      "category": "기타",
-      "keywords": [],
-      "description": "[경남] 창녕군 2027년 청년창업농 맞춤형 지원사업 신청 접수 공고",
-      "requirements": [],
-      "specUrl": "",
-      "draftUrl": "",
-      "contact": "",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128260",
       "source": "bizinfo"
     }
   ]
