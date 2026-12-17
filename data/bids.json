@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 18:25",
+  "updatedAt": "2026-12-17 10:41",
   "status": "done",
   "stage": "✅ 완료 — 15건",
   "total": 15,
@@ -25,26 +25,6 @@
       "source": "bizinfo"
     },
     {
-      "id": "BIZ-PBLN_000000000128431",
-      "stage": "지원사업",
-      "title": "[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 공고(글로벌 액셀러레이팅 지원사업)",
-      "agency": "",
-      "demandAgency": "",
-      "budget": "미정",
-      "deadline": "2026-12-23",
-      "postDate": "2026-12-15",
-      "contractType": "공모/지원",
-      "category": "기타",
-      "keywords": [],
-      "description": "[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 공고(글로벌 액셀러레이팅 지원사업)",
-      "requirements": [],
-      "specUrl": "",
-      "draftUrl": "",
-      "contact": "",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128431",
-      "source": "bizinfo"
-    },
-    {
       "id": "BIZ-PBLN_000000000128429",
       "stage": "지원사업",
       "title": "[전남광주] 진도군 2027년 청정 농수산물 TV홈쇼핑 방송 판매 지원사업 신청 모집 공고",
@@ -62,6 +42,26 @@
       "draftUrl": "",
       "contact": "",
       "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128429",
+      "source": "bizinfo"
+    },
+    {
+      "id": "BIZ-PBLN_000000000128431",
+      "stage": "지원사업",
+      "title": "[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 공고(글로벌 액셀러레이팅 지원사업)",
+      "agency": "",
+      "demandAgency": "",
+      "budget": "미정",
+      "deadline": "2026-12-23",
+      "postDate": "2026-12-15",
+      "contractType": "공모/지원",
+      "category": "기타",
+      "keywords": [],
+      "description": "[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 공고(글로벌 액셀러레이팅 지원사업)",
+      "requirements": [],
+      "specUrl": "",
+      "draftUrl": "",
+      "contact": "",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128431",
       "source": "bizinfo"
     },
     {
@@ -107,7 +107,7 @@
     {
       "id": "BIZ-PBLN_000000000128424",
       "stage": "지원사업",
-      "title": "2027년 일본 도쿄 K-F&B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 수정 공고(FOODEX JAPAN 2027 & 팝업스토어)",
+      "title": "2027년 일본 도쿄 K-F&B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 변경 공고(FOODEX JAPAN 2027 & 팝업스토어)",
       "agency": "",
       "demandAgency": "",
       "budget": "미정",
@@ -116,7 +116,7 @@
       "contractType": "공모/지원",
       "category": "기타",
       "keywords": [],
-      "description": "2027년 일본 도쿄 K-F&B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 수정 공고(FOODEX JAPAN 2027 & 팝업스토어)",
+      "description": "2027년 일본 도쿄 K-F&B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 변경 공고(FOODEX JAPAN 2027 & 팝업스토어)",
       "requirements": [],
       "specUrl": "",
       "draftUrl": "",
